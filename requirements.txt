@@ -1,0 +1,6 @@
+pandas
+matplotlib
+pillow
+jupyter
+notebook
+tqdm
